@@ -23,6 +23,8 @@ Give every interactive element a background shape, a border, an underline or a c
 
 Pick a small set of alignment edges and put everything on them. Use one project spacing step per level of nesting, where `16px` is a useful default. See [grouping-and-alignment.md](grouping-and-alignment.md#align-to-shared-edges).
 
+Edges 1 to 3px apart read as a mistake: align them exactly or part them by at least `8px`. See [grouping-and-alignment.md](grouping-and-alignment.md#no-near-tangents).
+
 ## Logical properties for anything that mirrors
 
 Write direction-dependent layout as leading and trailing: `margin-inline-start`, `padding-inline-end`, `inset-inline-start`, `text-align: start`. Reserve physical left and right for physical geometry such as safe-area insets. The mapping table and the RTL progression rules are in [grouping-and-alignment.md](grouping-and-alignment.md#logical-properties-for-anything-that-mirrors).
@@ -70,6 +72,7 @@ Never park a critical action where resizing, zoom or scrolling clips it. Keep it
 | Detection pattern | Fix |
 | --- | --- |
 | `grid-template-columns: … 1fr` or a flex child holding long text or a wide table, overflowing its track | `minmax(0, 1fr)` on the track, `min-width: 0` on the flex child |
+| Two edges 1 to 3px apart, or content stopping a few pixels short of its container's edge | Align them exactly, or part them by at least `8px` |
 | `width: 100vw` | `width: 100%`; `100vw` includes the scrollbar and scrolls horizontally on desktop |
 | `height: 100vh` on a full-height mobile pane | `100dvh`, so the browser toolbar and keyboard never cover the bottom |
 | `height:` with a fixed length on a box holding text | `min-height`, or `max-height` with `overflow-y: auto` |

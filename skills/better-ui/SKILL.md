@@ -97,6 +97,10 @@ An icon's rendered stroke tracks the weight of the text beside it, from `1.5px` 
 
 Icons use `currentColor` and take hover, selected and disabled states from CSS color and opacity, never from separate assets. Outline is the default variant, and fill marks the active state. Under `dir="rtl"`, mirror only icons whose meaning follows reading direction. See [icons.md](icons.md#icons-in-rtl).
 
+## Nothing that reads as generated
+
+Icons come from one set, never drawn by hand. No sparkle, wand or purple standing in for "AI", no letter in a colored square as a logo, no emoji as icons, and other companies' logos are their real artwork. The list is in [icons.md](icons.md#marks-that-read-as-generated).
+
 ## Before you finish
 
 | Detection | Fix |

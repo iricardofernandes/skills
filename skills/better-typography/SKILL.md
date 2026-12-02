@@ -70,6 +70,8 @@ Keep interface text at `text-align: start`. `justify` belongs only in specific e
 
 Apply `font-variant-numeric: tabular-nums` to timers, counters, prices and numeric table columns, so every digit keeps one width and nothing shifts. Leave figures in prose proportional.
 
+A centered amount centers its digits and hangs the currency sign outside them. See [details-and-accessibility.md](details-and-accessibility.md#centered-amounts).
+
 ## Truncate with a way back
 
 For one line, `overflow: hidden`, `text-overflow: ellipsis` and `white-space: nowrap`, which Tailwind's `truncate` sets together. For several, `display: -webkit-box`, `-webkit-box-orient: vertical`, `-webkit-line-clamp: 3` and `overflow: hidden`, which Tailwind's `line-clamp-3` emits.

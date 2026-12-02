@@ -70,6 +70,21 @@ a:hover {
 
 The transform shrinks the whole box, not only the glyphs, so let a wrapper draw the field's surface and keep the input transparent. A background, border or ring on the scaled element shrinks with the text and misses the intended hit area.
 
+## Centered amounts
+
+A centered amount centers its digits, not its sign. `$45` centered as one string sits right of center to the eye, because the sign adds width the eye doesn't count. Make the digits the centered box and hang the sign outside it:
+
+```css
+.amount { position: relative; display: inline-block; }
+.amount__sign { position: absolute; right: 100%; }
+```
+
+```html
+<span class="amount"><span class="amount__sign">$</span>45</span>
+```
+
+When the amount animates, roll only the digits; the sign stays still.
+
 ## Decorative text
 
 | Property | Effect |

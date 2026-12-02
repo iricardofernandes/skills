@@ -83,6 +83,9 @@
 ### Plain words, and what happens next
 **Check:** jargon; buttons like "Submit" or "OK"; errors without a next step. **Why:** people act on the words. **Typical fix:** a verb plus an object ("Book 9:30"), and errors that say what to do and who does it.
 
+### Nothing reads as generated
+**Check:** icons drawn by hand or mixed from several sets; a sparkle, wand or purple as the "AI" signal; a letter in a colored square standing in for a logo; emoji used as icons. **Why:** these are the first marks that make a screen look machine-made. **Typical fix:** icons from the product's set, the feature shown doing its job, the real logo or a text wordmark (`better-ui`, icons, "Marks that read as generated").
+
 ## Consistency
 
 ### The same piece looks the same everywhere

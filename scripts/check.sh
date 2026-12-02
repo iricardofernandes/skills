@@ -16,8 +16,8 @@ for f in skills/*/SKILL.md; do
 done
 
 # Attribution lives in THIRD_PARTY_NOTICES.md only.
-if grep -rniE 'kowalski|emil|krehel|jakub|pocock|diego|animations\.dev' skills agents global README.md \
-     | grep -v 'sonner\.emilkowal\.ski'; then
+if grep -rniE 'kowalski|emil|krehel|jakub|pocock|diego|benji|stageshow|animations\.dev' skills agents global README.md \
+     | grep -v 'sonner\.emilkowal\.ski' | grep -v 'github\.com/benjitaylor/liveline'; then
   fail "author references outside THIRD_PARTY_NOTICES.md"
 fi
 

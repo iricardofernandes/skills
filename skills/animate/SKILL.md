@@ -168,6 +168,8 @@ const closedX = reduce ? 0 : '-100%';
 
 Reduced motion means **fewer and gentler** animations, not zero — keep transitions that aid comprehension, remove movement and position changes.
 
+**Pick the resting frame.** For an animation that tells a story (a demo, a hero, an onboarding step), the frame shown under reduced motion, in a thumbnail or a screenshot is the one most people see. It must explain the result on its own: the state after the action, never a frame caught mid-change (a digit mid-roll or a label mid-fade reads as a glitch when it holds still).
+
 ## Recipes
 
 For ready-to-build implementations of the common cases — button press, dropdown, tooltip, modal, drawer, toast, accordion, stagger, hold-to-confirm, tab indicator, scroll reveal, drag-to-dismiss — see [RECIPES.md](RECIPES.md). Load it whenever the request matches one of those components; start from the recipe rather than from a blank file.
@@ -191,6 +193,10 @@ Self-check before you finish. Each of these is an automatic block in `review-ani
 | Ungated `:hover` motion | `@media (hover: hover) and (pointer: fine)` |
 | Missing `prefers-reduced-motion` | Gentler variant, not zero |
 | Everything entering at once | 30–80ms stagger |
+| A changing status word as two spans crossfading in place | Roll the text in one slot; the old word leaves as the new one enters |
+| A spinner that appears still, then starts turning | Start the rotation before it is visible; keep it turning through its fade out |
+| A new row or label shoving its neighbors in one frame | Animate the containing track, or open the space together with the arrival |
+| A loop that visibly rewinds data (a count running back down, rows un-adding) | Reset out of view, behind a visible cause, or bring the next data in as new |
 
 ## Output
 

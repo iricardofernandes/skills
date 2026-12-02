@@ -29,6 +29,10 @@ Reach for each tool only where the one before it can't carry the structure:
 
 Where a separator is genuinely needed, keep it a low-contrast hairline. Never pair it with a large gap that already did the job.
 
+## No near-tangents
+
+Edges 1 to 3px apart read as an accident, not a choice. Line them up exactly, or part them by at least the gap the layout already uses and never by less than `8px`. The same goes for content that stops just short of a container edge: give it real room, or let it run past the edge on purpose.
+
 ## Keep controls distinct from content
 
 ```html

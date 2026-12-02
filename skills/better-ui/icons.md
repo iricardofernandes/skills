@@ -1,6 +1,6 @@
 # Icons
 
-Icon stroke weight, sizing, state colors, variants and RTL mirroring.
+Icon stroke weight, sizing, state colors, variants, RTL mirroring and the marks that make an interface read as generated.
 
 ## Match icon stroke to text weight
 
@@ -77,6 +77,19 @@ Cross-fade the swap with the values in [icon-transitions.md](icon-transitions.md
 - Prefer a simplified glyph for small contexts over scaling down detailed artwork.
 - Where the set ships per-size grids such as `16`, `20` and `24`, use the grid that matches the render size. A 24px drawing scaled to 16px lands off the pixel grid and renders soft.
 - Always SVG, never raster.
+
+## Marks that read as generated
+
+These are the first things that make an interface look machine-made. Check for them on every screen.
+
+- **Icons come from a set, never from your hand.** Use the product's own icon pack first (its dependencies, icons folder, sprite or `Icon` component); otherwise one set chosen on purpose. A glyph drawn by hand never matches the weight of its neighbors.
+- **No hand-drawn marks.** Pins, badges, ringed dots, cursors and chips come from the component library or the product's assets, or they are left out.
+- **No AI decoration.** No sparkle, wand or star to signal "AI", and no purple as the AI color. Show what the feature does. The product's own icon is fine, even when it is a sparkle.
+- **No invented logo.** A letter or glyph in a colored square is not a brand mark. Use the real mark, or a plain text wordmark.
+- **Other companies' logos are their real artwork,** in original proportions and colors, from the brand's official source; never a look-alike.
+- **Emoji are content, never icons.** A playful look rounds the icons; it does not swap them for emoji.
+- **One family, one stroke, one size per surface.** Equal boxes can still hide a heavy fill beside a thin outline; the one exception is the outline/fill state pair in [Outline default, fill active](#outline-default-fill-active).
+- **Even glyphs in even boxes.** An odd-sized icon in an even box lands on a half pixel and snaps when motion ends.
 
 ## Icons in RTL
 

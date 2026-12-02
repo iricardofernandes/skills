@@ -65,6 +65,10 @@ Flag these on sight, hard:
 - Missing `prefers-reduced-motion` handling on movement
 - Ungated `:hover` motion
 - Symmetric enter/exit timing on a press-and-release or hold interaction
+- A changing status word or value as two spans crossfading in place instead of rolling in one slot
+- A spinner that appears still and starts turning after it is visible
+- A new row or label shoving its neighbors in one frame
+- A loop that visibly rewinds data; see "Changes in place" in [STANDARDS.md](STANDARDS.md)
 - Everything-at-once entrance where a 30–80ms stagger belongs
 
 ## Remedial Preference Hierarchy

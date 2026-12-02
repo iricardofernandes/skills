@@ -146,6 +146,15 @@ Slow where the user is deciding, fast where the system responds.
 
 When a crossfade shows two overlapping states despite tuning easing/duration, add subtle `filter: blur(2px)` during the transition to blend them into one perceived transformation. Keep blur < 20px (heavy blur is expensive, especially Safari).
 
+## Changes in place
+
+- **Text that changes value rolls.** A status word (Queued, Running, Passed) or a counter changes inside one slot: the old text leaves as the new arrives. Two spans crossfading in place overlap mid-fade and read as a smudge. Several rows changing at once cascade about 60ms apart; a column changing in unison reads as flicker. (Crossfade with blur stays the tool for icons and layered states, above.)
+- **Change only what changed.** Unchanged words and digits stay still; the changed span moves what follows by its measured width.
+- **Added content makes room as it arrives.** A new row carries the rows below it; an icon appearing beside a label opens its width and gap together. Neighbors never jump in one frame.
+- **A spinner turns before it is visible** and keeps turning through its fade out.
+- **A loop never rewinds data in view.** A demo or carousel resets out of sight, behind a visible cause (clear, undo, close), or brings the next data in as new.
+- **Nothing pops.** Everything that enters has an entrance and stays mounted until its exit finishes.
+
 ## Stagger
 
 Stagger group entrances; 30–80ms between items. Longer delays feel slow. Stagger is decorative — never block interaction while it plays.
@@ -180,6 +189,7 @@ Reduced motion means fewer and gentler animations, not zero — keep transitions
 - **Slow motion**: bump duration 2–5× or use DevTools animation inspector. Check colors crossfade cleanly, easing doesn't stop abruptly, `transform-origin` is right, coordinated properties stay in sync.
 - **Frame-by-frame**: Chrome DevTools Animations panel reveals timing drift between coordinated properties.
 - **Real devices** for gestures (drawers, swipe) — connect a phone, hit the dev server by IP, use Safari remote devtools.
+- **Filmstrip**: capture the interaction every 50–100ms with Playwright (`page.screenshot` in a loop, or a video at reduced speed) and read the frames in order. Handoff jumps, a label sliced by a moving edge, a row shoving its neighbor and a mid-change resting frame are visible there and invisible in the code.
 - **Fresh eyes next day** — imperfections invisible during development surface later.
 
 ## Cohesion
