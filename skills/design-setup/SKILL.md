@@ -27,7 +27,7 @@ Before the first screen, agree on what the product is, who it's for, how it shou
    - Skip any question already answered.
    - Stop when the answers are enough to design the first screen. Six good answers beat fifteen.
 3. **References are required.** Ask for 2–5 products, sites or images they like. For each one, ask **what to take and what to avoid**. If it's a link or an image you can open, look at it and say what you see before asking.
-4. **Write `DESIGN.md`** at the project root from [the template](references/design-md-template.md), with all eight sections: Product, Audience and voice, Mood, Brand, References, Constraints, Decisions log, Open questions.
+4. **Write `DESIGN.md`** at the project root from [the template](references/design-md-template.md), with all nine sections: Product, Audience and voice, Mood, Brand, References, Constraints, Rules (empty at setup), Decisions log, Open questions.
    - Use their words where you can.
    - Anything you inferred and they didn't confirm goes under Open questions, not into the brief as fact.
 5. **Stop and show the person `DESIGN.md`.** Change it until they approve it.
@@ -67,7 +67,7 @@ Then continue with the task they asked for.
 
 ## Done when
 
-`DESIGN.md` is approved with its eight sections, and the foundations are settled: created and approved through `design-system`, or (with a system in code) imported through `design-sync` or the import declined and logged. After a "skip": `DESIGN.md` is written with its assumptions marked, the foundations exist (approved, or already in the project), and the original task has continued.
+`DESIGN.md` is approved with its nine sections, and the foundations are settled: created and approved through `design-system`, or (with a system in code) imported through `design-sync` or the import declined and logged. After a "skip": `DESIGN.md` is written with its assumptions marked, the foundations exist (approved, or already in the project), and the original task has continued.
 
 ## Common mistakes
 

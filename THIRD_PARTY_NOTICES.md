@@ -32,7 +32,7 @@ SOFTWARE.
 
 ## emilkowalski/skills
 
-https://github.com/emilkowalski/skills — used in: animate, animate-expo, animation-performance, animation-vocabulary, find-animation-opportunities, improve-animations, review-animations, pick-ui-library, mobile-native, apple-design, design-eng
+https://github.com/emilkowalski/skills — used in: animate, animate-expo, animation-performance, animation-vocabulary, find-animation-opportunities, improve-animations, review-animations, pick-ui-library, mobile-native, apple-design, design-eng, choreograph, remove-animations, gestures, learn-taste, fix-layout-shift
 
 ```
 MIT License

@@ -36,6 +36,12 @@ Example:
 Example: Phone first (390 px) and laptop (1280 px). WCAG AA, 18 px body text, 48 px tap targets. Light theme only.
 One outline icon set. Motion only for confirmations.
 
+## Rules
+<Taste rules learned while working, grouped in `###` subsections: Surfaces · Color · Typography · Spacing & layout · Motion · Interaction · Copy. Each rule is a bold line with a `Why:` line under it. Empty at setup; `learn-taste` fills it.>
+Example: ### Surfaces
+- **Raised surfaces use `shadow-raised`, never a solid border.**
+  Why: a solid border looks flat and heavy; a shadow adapts to both themes.
+
 ## Decisions log
 - <YYYY-MM-DD> — <decision> — <why>
 Example: - 2026-11-15 — No dark mode for now — members book in daylight; it halves the states to design.
