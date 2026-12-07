@@ -1,6 +1,7 @@
 ---
 name: design-setup
 description: Use when a request to design or create a page, screen or element starts in a project with no DESIGN.md at its root, when the person asks to set up, define or start the design, style, brand or guidelines of a product, or runs /design-setup.
+model: opus
 ---
 
 # Design setup

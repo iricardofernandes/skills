@@ -34,6 +34,18 @@ Or from a clone, which also links `global/CLAUDE.md` into `~/.claude`:
 
 Skills marked user-invoked only run when you call them, for example `/variant` or `/break` (use `/craft:variant` if another installed skill has the same name). The rest also trigger on their own when the task matches.
 
+### Model routing
+
+Each part runs on the cheapest model that keeps its quality:
+
+| Model | Runs | Why |
+|---|---|---|
+| Opus | `plan`, `design`, `design-explore`, `design-critique`, `design-system`, `design-states`, `design-setup` (all `model: opus`), `security-reviewer` | Plans, design judgment and security mistakes are the expensive ones |
+| Sonnet | `code-reviewer`, `build-design`, `design-sync`, implementation | Reviewing a diff and executing a settled plan or drawn boards |
+| Haiku | the `Explore` agent that `plan` sends to search the codebase | File sweeps only; it returns `path:line`, never code |
+
+Pair it with `"model": "opusplan"` in `~/.claude/settings.json`: Opus in plan mode, Sonnet everywhere else.
+
 ### Design first
 
 New screens and flows are drawn before they are coded: `design` lays out every screen, state and component in the design tool (FigCraft by default: free, local, no quota), so you see every version of the design at once. Then `build-design` implements the boards, and the code is polished and reviewed with the motion, `better-*` and `interface-review` skills. The `better-*` skills are the standard in both phases: `design-critique` checks the boards against them before anything is built.

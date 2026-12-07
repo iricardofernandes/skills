@@ -1,6 +1,7 @@
 ---
 name: design
 description: Use when asked to design, create, mock up or redesign one or more pages, screens, flows or UI elements, or when the person runs /design.
+model: opus
 ---
 
 # Design

@@ -1,6 +1,7 @@
 ---
 name: design-critique
 description: Use when asked to review, critique, refine or polish a design or screen, when something "feels off", "looks busy" or "isn't good yet", after finishing a screen and before showing it, or before handing a design to code.
+model: opus
 ---
 
 # Design critique
