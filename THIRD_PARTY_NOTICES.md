@@ -144,7 +144,9 @@ SOFTWARE.
 
 ## benjitaylor/skills
 
-https://github.com/benjitaylor/skills (the `stageshow` skill) — adapted, without its React kit, in: better-ui (icons), better-layout, better-typography, design-critique, animate, review-animations, design (references/product-shots.md, references/bento.md)
+https://github.com/benjitaylor/skills (the `stageshow` skill) — its React kit is bundled, renamed to the demo kit, in landing (`playground/src/kit`); its guidance is adapted in: landing, better-ui (icons), better-layout, better-typography, design-critique, animate, review-animations, design (references/product-shots.md, references/bento.md)
+
+The demo kit's brand registry (`landing/playground/src/kit/brands/`) bundles SVG artwork from SVGL (MIT), payment-icons (Apache 2.0), Cryptocurrency Icons (CC0 1.0) and official Linear, American Express and Circle assets; per-file sources and licences are in `kit/brands/SOURCES.md`. The artwork and brand usage terms remain with their owners.
 
 ```
 MIT License

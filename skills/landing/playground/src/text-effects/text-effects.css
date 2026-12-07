@@ -1,0 +1,38 @@
+/* Text animations: transform, opacity, filter and clip only. Each holds its
+   finished state; the gallery replays them by remounting. */
+.tx-blur { display: inline-block; animation: tx-blur 900ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+@keyframes tx-blur { from { opacity: 0; filter: blur(10px); transform: translateY(4px); } }
+
+.tx-word { display: inline-block; white-space: nowrap; }
+.tx-piece { display: inline-block; animation: tx-rise 600ms cubic-bezier(0.23, 1, 0.32, 1) both; animation-delay: calc(var(--i) * var(--gap)); }
+@keyframes tx-rise { from { opacity: 0; transform: translateY(0.45em); } }
+
+.tx-mask { display: inline-block; overflow: hidden; padding-bottom: 0.08em; vertical-align: bottom; }
+.tx-mask > span { display: inline-block; animation: tx-mask 800ms cubic-bezier(0.65, 0, 0.35, 1) both; }
+@keyframes tx-mask { from { transform: translateY(105%); } }
+
+.tx-mono { font-variant-numeric: tabular-nums; font-family: ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: -0.02em; }
+
+.tx-caret { display: inline-block; width: 0.08em; height: 0.9em; margin-left: 0.06em; vertical-align: -0.05em; background: currentColor; animation: tx-caret 1s steps(1) infinite; }
+@keyframes tx-caret { 50% { opacity: 0; } }
+
+.tx-shine {
+  /* The text colour is transparent so the sweep shows through: the base colour must be explicit */
+  background: linear-gradient(100deg, var(--tx-base, #EDECE9) 40%, var(--tx-shine, #FFFFFF) 50%, var(--tx-base, #EDECE9) 60%) 0 0 / 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: tx-shine 2.8s linear infinite;
+}
+@keyframes tx-shine { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+
+.tx-rotate { position: relative; display: inline-grid; overflow: hidden; vertical-align: bottom; }
+.tx-rotate > span { grid-area: 1 / 1; opacity: 0; transform: translateY(100%); transition: transform 500ms cubic-bezier(0.65, 0, 0.35, 1), opacity 300ms ease; }
+.tx-rotate > span[data-on] { opacity: 1; transform: translateY(0); }
+.tx-rotate > .tx-rotate__sizer { visibility: hidden; opacity: 0; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tx-blur, .tx-piece, .tx-mask > span, .tx-caret, .tx-shine { animation: none; }
+  .tx-shine { color: inherit; background: none; }
+  .tx-rotate > span { transition: none; }
+}
