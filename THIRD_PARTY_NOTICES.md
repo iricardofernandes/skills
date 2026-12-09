@@ -4,7 +4,7 @@ Parts of this project are adapted from the MIT-licensed works below. Their licen
 
 ## jakubkrehel/skills
 
-https://github.com/jakubkrehel/skills — used in: better-*, interface-review, explain-interface, build-design, break, state-machine, variant
+https://github.com/jakubkrehel/skills — used in: better-*, viewport-audit, interface-review, explain-interface, build-design, break, state-machine, variant
 
 ```
 MIT License
